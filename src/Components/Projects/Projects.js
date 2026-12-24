@@ -1,42 +1,35 @@
-import React from 'react'
-import './Projects.css'
-import { Button, Text, Link, Collapse } from '@nextui-org/react';
+import React from 'react';
+import { Link } from '@heroui/react';
 import ProjectTile from '../ProjectTile/ProjectTile';
-import overseer from '../../Images/overseerSS.png'
-import gamevault from '../../Images/gamevaultSS.png'
-import vaxtrak from '../../Images/vaxtrakSS.png'
-
+import SectionHeading from '../SectionHeading/SectionHeading';
+import projectsConfig from '../../config/projects.json';
 
 function Projects() {
   return (
-    <div className='projects' id='projects'>
-        <Text h1 css={{ fontFamily: "Space Grotesk", textAlign: "center", textGradient: "45deg, $blue600 -20%, $pink600 80%"}}> Featured Projects </Text>
-        <ProjectTile title="Overseer"
-         desc="An order management project for large-scale production businesses. Finalist of Therap Javafest 2022."
-         tech="MySQL · Spring Boot · React.js · NextUI · CSS"
-         link="https://github.com/saminahsan/Overseer.git"
-         img={overseer}
-         />
+    <section id="projects" className="scroll-mt-20">
+      <div className="mx-auto w-full max-w-5xl px-6 py-24 sm:px-8 sm:py-28 lg:px-8 lg:py-32">
+        <SectionHeading>Featured Projects</SectionHeading>
 
-        <ProjectTile title="GameVault"
-         desc="A website for renting games and sharing opinions on them."
-         tech="MySQL · Spring Boot · React.js · NextUI · CSS"
-         link="https://github.com/saminahsan/CSE470-GameVault.git"
-         img={gamevault}
-         />
+        <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:gap-7">
+          {projectsConfig.projects.map((project) => (
+            <ProjectTile key={project.id} {...project} />
+          ))}
+        </div>
 
-        <ProjectTile title="VaxTrak"
-         desc="A COVID-19 vaccine registration, management and real-time case tracking website."
-         tech="MySQL · Express.js · React.js · Node.js · CSS"
-         link="https://github.com/aothoi/VaxTrak.git"
-         img={vaxtrak}
-         />
-
-        <Link css={{fontFamily: "Rubik"}} block isExternal color="primary" href="https://github.com/saminahsan?tab=repositories" target="_blank">
-          More projects available at my GitHub
-      </Link>
-    </div>
-  )
+        <div className="mt-12 flex justify-center sm:mt-16">
+          <Link
+            href="https://github.com/saminahsan?tab=repositories"
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-1.5 text-sm font-medium sm:text-base"
+          >
+            More projects available at my GitHub
+            <Link.Icon aria-hidden="true" />
+          </Link>
+        </div>
+      </div>
+    </section>
+  );
 }
 
-export default Projects
+export default Projects;

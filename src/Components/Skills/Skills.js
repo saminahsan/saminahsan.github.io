@@ -1,37 +1,58 @@
-import React from 'react'
-import './Skills.css'
-import { Button, Text, Link, Collapse } from '@nextui-org/react';
+import React from 'react';
+import { Chip, Typography } from '@heroui/react';
+import SectionHeading from '../SectionHeading/SectionHeading';
+import skillsConfig from '../../config/skills.json';
+
+function SubsectionHeading({ children }) {
+  return (
+    <div className="mb-7 border-y border-separator/80 py-4 sm:mb-9 sm:py-5">
+      <Typography
+        type="h3"
+        weight="semibold"
+        className="font-display text-sm leading-none tracking-tight text-foreground sm:text-base"
+      >
+        {children}
+      </Typography>
+    </div>
+  );
+}
 
 function Skills() {
   return (
-    <div className='skills' id='skills'>
-        <Text h1 css={{fontFamily: "Space Grotesk", textAlign: "center", textGradient: "45deg, $blue600 -20%, $pink600 80%"}}>
-            Technologies I've Worked With
-        </Text>
+    <section id="skills" className="scroll-mt-20">
+      <div className="mx-auto w-full max-w-5xl px-6 py-24 sm:px-8 sm:py-28 lg:px-8 lg:py-32">
+        <SectionHeading>Skills</SectionHeading>
 
-        <div className="badges">
-            <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white" alt="Java" />
-            <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript" />
-            <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" />
-            <img src="https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" />
-            <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="ReactJS" />
-            
-            <img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" alt="NodeJS" />
-            <img src="https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB" alt="ExpressJS" />
-            <img src="https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white" alt="Spring Boot" />
+        <div className="flex flex-col gap-16 sm:gap-20">
+          {skillsConfig.subsections.map((subsection) => (
+            <div key={subsection.id}>
+              <SubsectionHeading>{subsection.title}</SubsectionHeading>
 
-            <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
-            <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" />
-            <img src="https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-            
-            <img src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostGRESQL" />
-            <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-            <img src="https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
-
-            <img src="https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white" alt="LaTeX" />
+              <dl className="divide-y divide-separator/60">
+                {subsection.categories.map((category) => (
+                  <div
+                    key={category.id}
+                    className="flex flex-col gap-3 py-5 first:pt-0 last:pb-0 sm:flex-row sm:items-start sm:gap-6"
+                  >
+                    <dt className="shrink-0 text-xs font-semibold uppercase tracking-wider text-muted sm:w-48 sm:pt-1.5">
+                      {category.name}
+                    </dt>
+                    <dd className="flex flex-1 flex-wrap gap-2">
+                      {category.skills.map((skill) => (
+                        <Chip key={skill} size="sm" variant="soft" color="default">
+                          {skill}
+                        </Chip>
+                      ))}
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+          ))}
         </div>
-    </div>
-  )
+      </div>
+    </section>
+  );
 }
 
-export default Skills
+export default Skills;

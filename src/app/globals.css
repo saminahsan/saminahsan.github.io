@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+@import "@heroui/styles";
+
+@theme {
+  --font-sans: "Rubik", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display: "Space Grotesk", "Rubik", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  :root,
+  .light,
+  [data-theme="light"] {
+    --radius: 0.75rem;
+
+    --background: oklch(0.976 0.006 92);
+    --foreground: oklch(0.235 0.022 265);
+    --surface: oklch(0.995 0.003 92);
+    --surface-secondary: oklch(0.955 0.008 92);
+    --surface-tertiary: oklch(0.933 0.011 92);
+    --muted: oklch(0.49 0.022 265);
+    --border: oklch(0.885 0.012 92);
+    --separator: oklch(0.905 0.01 92);
+    --accent: oklch(0.54 0.19 275);
+    --accent-foreground: oklch(0.99 0.003 92);
+    --focus: var(--accent);
+    --link: var(--accent);
+  }
+
+  .dark,
+  [data-theme="dark"] {
+    --background: oklch(0.165 0.018 265);
+    --foreground: oklch(0.965 0.008 92);
+    --surface: oklch(0.21 0.02 265);
+    --surface-secondary: oklch(0.245 0.02 265);
+    --surface-tertiary: oklch(0.275 0.022 265);
+    --muted: oklch(0.72 0.022 265);
+    --border: oklch(0.3 0.02 265);
+    --separator: oklch(0.298 0.02 265);
+    --accent: oklch(0.72 0.15 278);
+    --accent-foreground: oklch(0.17 0.02 265);
+    --focus: var(--accent);
+    --link: var(--accent);
+  }
+}

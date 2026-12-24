@@ -1,0 +1,45 @@
+{
+  "name": "Samin Ahsan",
+  "tagline": "Researcher & Software Engineer",
+  "portrait": "https://drive.google.com/file/d/1glWMkl6lMqZ6IKNonr5vG4pnzP9dk4N5/view?usp=sharing",
+  "bio": "I'm a Java-focused software engineer with experience in EdTech and Healthtech. I prioritize code quality and extensible implementations leveraging AI. As a researcher, my interests span Human-Computer Interaction and Software Engineering, exploring how interactive systems shape decision-making, awareness, and workload, and how empirically evaluated design interventions can better support users and developers.",
+  "researchInterests": [
+    "Human-Computer Interaction",
+    "Software Engineering",
+    "Artificial Intelligence"
+  ],
+  "resume": [
+    {
+      "id": "cv",
+      "title": "Academic CV",
+      "url": "https://drive.google.com/file/d/1wm0m1GL9B1GtdyZdrYU5vk2Cb-I5qbhX/view?usp=sharing"
+    },
+    {
+      "id": "resume",
+      "title": "Industry Resume",
+      "url": "https://drive.google.com/file/d/15KuNJE5dcHumQnzLnKmtS2l8EPhN0Vmy/view?usp=sharing"
+    }
+  ],
+  "social": {
+    "location": "Dhaka, Bangladesh",
+    "emails": [
+      {
+        "id": "academic",
+        "label": "Academic",
+        "address": "samin.ahsan@g.bracu.ac.bd"
+      },
+      {
+        "id": "personal",
+        "label": "Personal",
+        "address": "samin.ahsan1497@gmail.com"
+      }
+    ],
+    "phone": "+8801738684982",
+    "googleScholar": "https://scholar.google.com/citations?user=nD-ragQAAAAJ&hl=en&authuser=1",
+    "orcid": "https://orcid.org/0009-0007-0511-4612",
+    "orcidId": "0009-0007-0511-4612",
+    "linkedin": "https://www.linkedin.com/in/samin-ahsan/",
+    "github": "https://github.com/saminahsan",
+    "repository": "https://github.com/saminahsan/saminahsan.github.io"
+  }
+}

@@ -1,0 +1,97 @@
+[
+  {
+    "year": "2024",
+    "items": [
+      {
+        "id": "java-developer",
+        "title": "Java Developer",
+        "organization": "Orbund LLC",
+        "organizationHref": "https://orbund.com/",
+        "location": "Dhaka, Bangladesh (Onsite)",
+        "meta": "Full-time",
+        "period": "Jan 2024 - Oct 2026",
+        "description": "Based in Kansas, USA, Orbund provides Student Information System (SIS) to educational institutions. In this role, I owned several production features and was involved in every step of the SDLC, including communicating directly with clients, requirement analysis, testing, and technical documentation.",
+        "skills": [
+          "Java",
+          "JavaScript",
+          "MySQL",
+          "JSP/Servlet",
+          "REST API",
+          "OAuth",
+          "GCP",
+          "Postman",
+          "Nylas API",
+          "LTI 1.3",
+          "JIRA",
+          "Backend Development",
+          "AI-assisted Development",
+          "Requirements Analysis",
+          "Technical Documentation"
+        ],
+        "bullets": [
+          "Led the integration with an Oracle ERP system from the Puerto Rico Department of Education, in collaboration with Deloitte, for the routine exchange of students' financial aid data.",
+          "Built a custom email client with a synchronization algorithm using the Nylas API, enhancing communication capabilities of the system.",
+          "Integrated Learning Tools Interoperability (LTI 1.3) services, enabling seamless connection between the Orbund SIS and compatible LMS systems.",
+          "Developed efficient features and optimized processes up to 60%, primarily for the U.S. financial aid module, by leveraging AI tools to accelerate workflows and reduce processing times in an Agile environment.",
+          "Implemented a dynamic rule engine to automate conditional logic and form-field actions, significantly reducing development time almost 3x for user-driven customizations."
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2023",
+    "items": [
+      {
+        "id": "software-engineer-intern",
+        "title": "Software Engineer Intern",
+        "organization": "Square Health Ltd.",
+        "organizationHref": "https://squarehealth.com.bd/",
+        "location": "Dhaka, Bangladesh (Onsite)",
+        "meta": "Internship",
+        "period": "Feb 2023 - May 2023",
+        "description": "A concern of multinational conglomerate Square Group, Square Health Ltd is a healthcare services aggregator aiming to digitize the health sector in Bangladesh.",
+        "skills": [
+          "Angular",
+          "PrimeNG",
+          "Spring Boot",
+          "MySQL",
+          "Frontend Development",
+          "Database Design",
+          "Requirements Analysis"
+        ],
+        "bullets": [
+          "Developed a secure, high-performance front-end using Angular, ensuring usability and maintainability.",
+          "Collaborated with the backend team to ensure data consistency and improving system reliability.",
+          "Analyzed system requirements and designed an optimized database, improving data retrieval speed and scalability."
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2021",
+    "items": [
+      {
+        "id": "ux-engineer-intern",
+        "title": "UX Engineer Intern",
+        "organization": "Penguin.com.bd",
+        "organizationHref": "https://www.penguin.com.bd/",
+        "location": "Dhaka, Bangladesh (Remote)",
+        "meta": "Internship",
+        "period": "Mar 2021 - May 2021",
+        "description": "Penguin is an e-commerce startup in Bangladesh specializing in tech & gadgets.",
+        "skills": [
+          "UX Research",
+          "Figma",
+          "Prototyping",
+          "React",
+          "Reusable UI Components"
+        ],
+        "bullets": [
+          "Researched and designed the UX for a consumer-facing mobile app.",
+          "Created reusable and interactive mockups in Figma, accelerating the design-to-development cycle.",
+          "Implemented UI components in React, ensuring consistency and reducing development overhead."
+        ]
+      }
+    ]
+  }
+]

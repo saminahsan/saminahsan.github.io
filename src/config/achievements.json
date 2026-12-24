@@ -1,0 +1,117 @@
+{
+  "awards": [
+    {
+      "year": "2023",
+      "items": [
+        {
+          "id": "bracu-research-grant",
+          "title": "Research Grant",
+          "organization": "BRAC University",
+          "organizationHref": "https://www.bracu.ac.bd/",
+          "meta": "Grant",
+          "period": "2023",
+          "description": "Received a $500 grant to publish undergraduate thesis at an international conference."
+        },
+        {
+          "id": "highest-distinction",
+          "title": "Highest Distinction Award",
+          "organization": "BRAC University",
+          "organizationHref": "https://www.bracu.ac.bd/",
+          "meta": "Academic Award",
+          "period": "2023",
+          "description": "Awarded for completing undergraduate degree with CGPA 3.80 or higher without retakes."
+        }
+      ]
+    },
+    {
+      "year": "2019",
+      "items": [
+        {
+          "id": "vc-list",
+          "title": "Vice Chancellor's List",
+          "organization": "BRAC University",
+          "organizationHref": "https://www.bracu.ac.bd/",
+          "meta": "Academic Achievement",
+          "period": "2019 - 2023",
+          "description": "Awarded to students earning a GPA of 3.9 - 4.0 in a semester. Enlisted 6-times."
+        },
+        {
+          "id": "deans-list",
+          "title": "Dean's List",
+          "organization": "BRAC University",
+          "organizationHref": "https://www.bracu.ac.bd/",
+          "meta": "Academic Achievement",
+          "period": "2019 - 2023",
+          "description": "Awarded to students earning a GPA of 3.70 - 3.89 in a semester. Enlisted 2-times."
+        },
+        {
+          "id": "merit-scholarship",
+          "title": "Merit Scholarship",
+          "organization": "BRAC University",
+          "organizationHref": "https://www.bracu.ac.bd/",
+          "meta": "Academic Achievement",
+          "period": "2019 - 2023",
+          "description": "Awarded for outstanding academic performance, covering 10%-50% tuition fees."
+        }
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "year": "2024",
+      "items": [
+        {
+          "id": "orbund-best-dev",
+          "title": "Best Performance in Development Award",
+          "organization": "Orbund LLC",
+          "organizationHref": "https://orbund.com/",
+          "meta": "Professional Award",
+          "link": "https://lnkd.in/p/gaq9F6Na",
+          "linkLabel": "Post",
+          "period": "2024-2026",
+          "description": "Received the 'Best Performance in Development' Award and performance bonus for 2 consecutive years at Orbund LLC."
+        }
+      ]
+    },
+    {
+      "year": "2022",
+      "items": [
+        {
+          "id": "therap-javafest-finalist",
+          "title": "Therap Javafest Finalist",
+          "organization": "Therap (BD) Ltd.",
+          "organizationHref": "https://therapbd.com/",
+          "department": "Javafest 2022",
+          "meta": "Competition",
+          "link": "https://www.linkedin.com/posts/therapjavafest2022-therapbd-share-6969942105779564544-68s4/",
+          "linkLabel": "Post",
+          "period": "2022",
+          "description": "Finalist with Overseer, an order management project for large-scale production businesses built with React, Spring Boot, and MySQL."
+        }
+      ]
+    },
+    {
+      "year": "2021",
+      "items": [
+        {
+          "id": "cityu-it-olympiad",
+          "title": "6th in IT Olympiad",
+          "organization": "City University",
+          "organizationHref": "https://cityuniversity.ac.bd/",
+          "department": "CSE Festival 2021",
+          "meta": "Competition",
+          "period": "2021"
+        },
+        {
+          "id": "cityu-math-olympiad",
+          "title": "8th in Math Olympiad",
+          "organization": "City University",
+          "organizationHref": "https://cityuniversity.ac.bd/",
+          "department": "CSE Festival 2021",
+          "meta": "Competition",
+          "period": "2021"
+        }
+      ]
+    }
+  ]
+}
