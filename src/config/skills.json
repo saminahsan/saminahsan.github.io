@@ -1,0 +1,110 @@
+{
+  "subsections": [
+    {
+      "id": "research",
+      "title": "Research Skills",
+      "categories": [
+        {
+          "id": "research-methods",
+          "name": "Research Methods",
+          "skills": [
+            "Literature Review",
+            "User Interviews",
+            "Surveys",
+            "Codebook Development",
+            "NASA-TLX Workload Measurement"
+          ]
+        },
+        {
+          "id": "data-analysis",
+          "name": "Data & Analysis",
+          "skills": [
+            "Thematic Analysis",
+            "Statistical Analysis",
+            "Data Visualization",
+            "Benchmarking",
+            "Fine-tuning"
+          ]
+        },
+        {
+          "id": "ml-nlp",
+          "name": "Machine Learning & NLP",
+          "skills": [
+            "scikit-learn",
+            "Keras",
+            "pandas",
+            "NumPy"
+          ]
+        },
+        {
+          "id": "design-communication",
+          "name": "Design & Communication",
+          "skills": [
+            "Prototyping",
+            "Figma",
+            "Academic Writing",
+            "LaTeX",
+            "Zotero"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "software-engineering",
+      "title": "Software Engineering",
+      "categories": [
+        {
+          "id": "agenticdev",
+          "name": "Agentic Development",
+          "skills": ["Opencode", "MCP", "RAG", "LangChain", "Agent Orchestration"]
+        },
+        {
+          "id": "languages",
+          "name": "Languages",
+          "skills": ["Java", "JavaScript", "TypeScript", "Python"]
+        },
+        {
+          "id": "frameworks",
+          "name": "Frameworks & Libraries",
+          "skills": [
+            "Spring Boot",
+            "React",
+            "Angular",
+            "Node.js",
+            "Express.js"
+          ]
+        },
+        {
+          "id": "webdev",
+          "name": "Web Technologies",
+          "skills": [
+            "OAuth",
+            "JSP", 
+            "Servlet",
+            "REST API",
+            "HTML",
+            "CSS",
+            "jQuery"
+          ]
+        },
+        {
+          "id": "databases",
+          "name": "Databases",
+          "skills": ["MySQL", "PostgreSQL"]
+        },
+        {
+          "id": "tools-practices",
+          "name": "Tools & Practices",
+          "skills": [
+            "Git",
+            "LaTeX",
+            "Agile",
+            "SDLC",
+            "Figma",
+            "Technical Documentation"
+          ]
+        }
+      ]
+    }
+  ]
+}

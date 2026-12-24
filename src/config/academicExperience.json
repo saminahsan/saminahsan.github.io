@@ -1,0 +1,54 @@
+[
+  {
+    "year": "2023",
+    "items": [
+      {
+        "id": "adjunct-lecturer",
+        "title": "Adjunct Lecturer",
+        "organization": "BRAC University",
+        "organizationHref": "https://www.bracu.ac.bd/",
+        "department": "Department of Computer Science & Engineering",
+        "location": "Dhaka, Bangladesh",
+        "meta": "Contractual",
+        "period": "Sep 2023 - Dec 2023",
+        "skills": [
+          "Teaching",
+          "Academic communication",
+          "Python",
+          "Cloud Computing",
+          "Research guidance",
+          "Assessment Design"
+        ],
+        "bullets": [
+          "Facilitated laboratory sessions for CSE110: Programming Languages I, CSE111: Programming Languages II, and CSE484: Cloud Computing courses.",
+          "Contributed to the development of problem sets for effective course delivery and assessments.",
+          "Managed lab resources and study materials."
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2022",
+    "items": [
+      {
+        "id": "teaching-assistant",
+        "title": "Teaching Assistant",
+        "organization": "BRAC University",
+        "organizationHref": "https://www.bracu.ac.bd/",
+        "department": "Department of Mathematics & Natural Sciences",
+        "location": "Dhaka, Bangladesh",
+        "meta": "Part-time",
+        "period": "Feb 2022 - Dec 2022",
+        "skills": [
+          "Student Consultation",
+          "Academic communication",
+          "Grading"
+        ],
+        "bullets": [
+          "Provided consultation to and evaluated assignment scripts of around 100 students every semester.",
+          "Maintained grade sheets of student evaluations and assisted the faculty in course management."
+        ]
+      }
+    ]
+  }
+]

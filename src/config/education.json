@@ -1,0 +1,51 @@
+[
+  {
+    "year": "2019",
+    "items": [
+      {
+        "id": "bsc-cse",
+        "title": "B.Sc. in Computer Science & Engineering",
+        "organization": "BRAC University",
+        "organizationHref": "https://www.bracu.ac.bd/",
+        "location": "Dhaka, Bangladesh",
+        "meta": "CGPA 3.90 / 4.00",
+        "period": "Jan 2019 - Jan 2023",
+        "bullets": [
+          "Highest Distinction Award.",
+          "6-time VC's list and 2-time Dean's list Academic Achievement Award with Merit Scholarships."
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2018",
+    "items": [
+      {
+        "id": "hsc",
+        "title": "Higher Secondary Certificate (HSC), Science",
+        "organization": "Notre Dame College",
+        "organizationHref": "https://www.ndc.edu.bd/",
+        "location": "Dhaka, Bangladesh",
+        "meta": "GPA 5.00 / 5.00",
+        "period": "2016 - 2018"
+      }
+    ]
+  },
+  {
+    "year": "2016",
+    "items": [
+      {
+        "id": "ssc",
+        "title": "Secondary School Certificate (SSC), Science",
+        "organization": "St. Joseph Higher Secondary School",
+        "organizationHref": "https://www.sjs.edu.bd/",
+        "location": "Dhaka, Bangladesh",
+        "meta": "GPA 5.00 / 5.00",
+        "period": "2008 - 2016",
+        "bullets": [
+          "Extra-curriculars: Editor at Scintilla Science Club (2015-2016), 1st place at Scintilla Science Festival 2016, executive member of Josephite Cultural Forum, participated in quiz competitions."
+        ]
+      }
+    ]
+  }
+]

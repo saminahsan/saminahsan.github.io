@@ -1,0 +1,183 @@
+{
+  "hobbies": [
+    {
+      "id": "travelling",
+      "label": "Travelling",
+      "type": "travel-map",
+      "title": "Places I've Explored",
+      "description": "I love exploring new streets, local food, and growing the list of stamps in my passport with my dear travel partner, my wife. Find the countries I've visited so far:",
+      "visited": [
+        {
+          "id": "bangladesh",
+          "country": "Bangladesh",
+          "flag": "🇧🇩",
+          "lat": 23.8,
+          "lng": 90.4
+        },
+        {
+          "id": "india",
+          "country": "India",
+          "flag": "🇮🇳",
+          "lat": 22,
+          "lng": 79
+        },
+        {
+          "id": "singapore",
+          "country": "Singapore",
+          "flag": "🇸🇬",
+          "lat": 1.35,
+          "lng": 103.82
+        },
+        {
+          "id": "malaysia",
+          "country": "Malaysia",
+          "flag": "🇲🇾",
+          "lat": 4.21,
+          "lng": 101.98
+        },
+        {
+          "id": "maldives",
+          "country": "Maldives",
+          "flag": "🇲🇻",
+          "lat": 3.2,
+          "lng": 73.2
+        }
+      ]
+    },
+    {
+      "id": "cooking",
+      "label": "Cooking",
+      "type": "collection",
+      "title": "In the kitchen",
+      "description": "I love cooking and experimenting with different dishes. I like to believe that in a parallel universe, I am pursuing a career as a chef.",
+      "groups": [
+        {
+          "title": "Dishes I Cook Often",
+          "items": [
+            {
+              "name": "Fried Rice"
+            },
+            {
+              "name": "Air-fried Chicken"
+            },
+            {
+              "name": "Chinese-sauteed vegetables"
+            },
+            {
+              "name": "Stir-fried Noodles"
+            },
+            {
+              "name": "Beef burgers"
+            }
+          ]
+        },
+        {
+          "title": "Cooking Channels I Follow",
+          "items": [
+            {
+              "name": "Kenji López-Alt",
+              "link": "https://www.youtube.com/@JKenjiLopezAlt"
+            },
+            {
+              "name": "Binging with Babish",
+              "link": "https://www.youtube.com/@bingingwithbabish"
+            },
+            {
+              "name": "Tasty",
+              "link": "https://www.youtube.com/@buzzfeedtasty"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "video-games",
+      "label": "Video Games",
+      "type": "collection",
+      "title": "Favourite Worlds",
+      "description": "Stories and immersive worlds I keep coming back to, often with my wife.",
+      "groups": [
+        {
+          "title": "Favourite Games",
+          "items": [
+            {
+              "name": "Red Dead Redemption 2",
+              "note": "All-time favorite, best game to this day.",
+              "link": "https://www.rockstargames.com/reddeadredemption2"
+            },
+            {
+              "name": "Uncharted 4: A Thief's End",
+              "note": "The best linear action-adventure game.",
+              "link": "https://thewitcher.com/en/witcher3"
+            },
+            {
+              "name": "Grand Theft Auto VI",
+              "note": "Currently playing, but the level of detail already has us hooked.",
+              "link": "https://www.rockstargames.com/VI"
+            },
+            {
+              "name": "Overcooked! 2",
+              "note": "Best co-op game to play with your partner.",
+              "link": "https://store.steampowered.com/app/728880/Overcooked_2/"
+            },
+            {
+              "name": "Valorant",
+              "note": "Our regular online game when there's nothing else to play.",
+              "link": "https://playvalorant.com/en-gb/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coffee-brewing",
+      "label": "Coffee Brewing",
+      "type": "collection",
+      "title": "A form of meditation",
+      "description": "Dialing in a good cup is part ritual, part experiment. These are the tools on my counter and the channels I learn from.",
+      "groups": [
+        {
+          "title": "Tools I Use",
+          "items": [
+            {
+              "name": "AeroPress",
+              "note": "My first coffee brewer. Quick, forgiving, and easy to travel with.",
+              "link": "https://aeropress.com/"
+            },
+            {
+              "name": "V60",
+              "note": "My go-to for light pour-overs."
+            },
+            {
+              "name": "French Press",
+              "note": "Simplest way to brew coffee in my opinion."
+            },
+            {
+              "name": "Stainless Steel Burr Grinder",
+              "note": "Cheap but reliable hand grinder for daily brews."
+            },
+            {
+              "name": "Digital Scale",
+              "note": "Keeping ratios consistent."
+            }
+          ]
+        },
+        {
+          "title": "YouTube Channels I Follow",
+          "items": [
+            {
+              "name": "James Hoffmann",
+              "note": "The GOAT of coffee. Deep dives into coffee science and gear.",
+              "link": "https://www.youtube.com/@jameshoffmann"
+            },
+            {
+              "name": "Tanner Colson",
+              "note": "Satisfying coffee brewing and equipment videos.",
+              "link": "https://www.youtube.com/@tannercolsoncoffee"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
