@@ -33,7 +33,7 @@ export const NAV_ITEMS = [
   { name: 'Education', link: '#education', icon: BookOpen },
   { name: 'Achievements', link: '#achievements', icon: Medal },
   { name: 'Skills', link: '#skills', icon: Sparkles },
-  { name: 'Projects', link: '#projects', icon: FolderCode },
+  // { name: 'Projects', link: '#projects', icon: FolderCode },
   { name: 'Hobbies', link: '#hobbies', icon: Heart },
   { name: 'Contact', link: '#contact', icon: Envelope },
 ];
@@ -164,7 +164,7 @@ function ProfileLinkList() {
               <div className="-mx-2 flex items-center gap-2 rounded-xl px-2 py-2 transition-colors duration-200 hover:bg-default/60">
                 <Icon className="size-4 shrink-0 text-muted/80" aria-hidden="true" />
                 <div className="flex min-w-0 flex-1 flex-col">
-                  <span className="text-[10px] font-medium uppercase leading-tight tracking-wider text-muted/70 xl:text-[11px]">
+                  <span className="text-[9px] font-medium uppercase leading-tight tracking-wider text-muted/70 xl:text-[10px]">
                     {item.label}
                   </span>
                   <Link
@@ -185,7 +185,7 @@ function ProfileLinkList() {
           return (
             <li
               key={item.label}
-              className="flex items-center gap-2.5 px-2 py-2 text-[13px] leading-snug text-muted xl:text-sm"
+              className="-mx-2 flex items-center gap-2.5 rounded-xl px-2 py-2 text-[13px] leading-snug text-muted xl:text-sm"
             >
               <Icon className="size-4 shrink-0 text-muted/80" aria-hidden="true" />
               <span>{item.label}</span>
@@ -255,20 +255,20 @@ function ProfilePanel({ compact }) {
         aria-hidden={!compact}
         className={cn(
           'overflow-hidden transition-[max-height,opacity,margin] duration-500 ease-out motion-reduce:transition-none',
-          compact ? 'mb-4 max-h-16 opacity-100' : 'mb-0 max-h-0 opacity-0'
+          compact ? 'mb-5 max-h-48 opacity-100 xl:mb-6' : 'mb-0 max-h-0 opacity-0'
         )}
       >
         <ProfileAvatar size="compact" decorative />
-      </div>
 
-      <div>
-        <p className="font-display text-base font-semibold tracking-tight text-foreground xl:text-lg">
-          {profileName}
-        </p>
-        <p className="mt-1 text-xs text-muted xl:text-sm">{profileTagline}</p>
-      </div>
+        <div className="mt-4">
+          <p className="font-display text-base font-semibold tracking-tight text-foreground xl:text-lg">
+            {profileName}
+          </p>
+          <p className="mt-1 text-xs text-muted xl:text-sm">{profileTagline}</p>
+        </div>
 
-      <div aria-hidden="true" className="my-5 h-px w-full shrink-0 bg-separator/80 xl:my-6" />
+        <div aria-hidden="true" className="mt-5 h-px w-full shrink-0 bg-separator/80 xl:mt-6" />
+      </div>
 
       <ProfileLinkList />
 
@@ -295,7 +295,7 @@ function MobileNav({ activeLink, onNavigate }) {
             <li key={item.link}>
               <Link
                 href={item.link}
-                onClick={(event) => onNavigate(event, item.link)}
+                onClick={() => onNavigate(item.link)}
                 aria-current={isActive ? 'page' : undefined}
                 className={cn(
                   'flex w-full items-center justify-start gap-3 rounded-xl px-3 py-2.5 text-sm font-medium no-underline outline-none transition-colors duration-200 hover:no-underline focus-visible:ring-2 focus-visible:ring-focus focus-visible:ring-offset-2 focus-visible:ring-offset-background',

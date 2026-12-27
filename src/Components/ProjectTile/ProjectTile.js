@@ -47,7 +47,7 @@ function ProjectTile({ title, description, tech, link, image }) {
 
         <div
           aria-hidden="true"
-          className="h-px w-10 bg-linear-to-r from-blue-500 via-indigo-500 to-pink-500"
+          className="h-px w-10 bg-accent"
         />
 
         <div className="flex flex-wrap items-center gap-1.5">

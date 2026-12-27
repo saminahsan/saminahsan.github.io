@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useState } from 'react';
 import {
   Button,
   Link,
@@ -21,7 +21,6 @@ import Projects from './Components/Projects/Projects';
 import Hobbies from './Components/Hobbies/Hobbies';
 import Skills from './Components/Skills/Skills';
 import Contact from './Components/Contact/Contact';
-import ProfileAvatar from './Components/ProfileAvatar';
 import ProfileNavigation, {
   NAV_ITEMS,
 } from './Components/ProfileNavigation/ProfileNavigation';
@@ -81,7 +80,6 @@ function App({ researchItems = [] }) {
   const [activeLink, setActiveLink] = useState(NAV_ITEMS[0].link);
   const [isScrolled, setIsScrolled] = useState(false);
   const drawerState = useOverlayState();
-  const scrollTimeoutRef = useRef(null);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -116,18 +114,9 @@ function App({ researchItems = [] }) {
     };
   }, []);
 
-  useEffect(() => {
-    return () => clearTimeout(scrollTimeoutRef.current);
-  }, []);
-
-  const handleMobileNavigate = (event, link) => {
-    event.preventDefault();
+  const handleMobileNavigate = (link) => {
     setActiveLink(link);
     drawerState.close();
-    clearTimeout(scrollTimeoutRef.current);
-    scrollTimeoutRef.current = window.setTimeout(() => {
-      document.querySelector(link)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }, 240);
   };
 
   const isProfileCompact = activeLink !== NAV_ITEMS[0].link;
@@ -181,7 +170,6 @@ function App({ researchItems = [] }) {
             </Button>
 
             <div className="flex min-w-0 items-center gap-1 min-[360px]:gap-2">
-              <ProfileAvatar size="nav" decorative className="lg:hidden" />
               <Link
                 href="#about"
                 className="min-w-0 max-w-full rounded-lg font-display text-[15px] font-semibold tracking-tight text-foreground no-underline outline-none transition-colors duration-200 hover:text-accent hover:no-underline focus-visible:ring-2 focus-visible:ring-focus focus-visible:ring-offset-4 focus-visible:ring-offset-background sm:text-base xl:text-lg"
@@ -234,7 +222,7 @@ function App({ researchItems = [] }) {
           <Research items={researchItems} />
           <Exp />
           <Skills />
-          <Projects />
+          {/* <Projects /> */}
           <Hobbies />
           <Contact />
         </main>

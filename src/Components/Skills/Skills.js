@@ -1,5 +1,5 @@
 import React from 'react';
-import { Chip, Typography } from '@heroui/react';
+import { Typography } from '@heroui/react';
 import SectionHeading from '../SectionHeading/SectionHeading';
 import skillsConfig from '../../config/skills.json';
 
@@ -37,12 +37,8 @@ function Skills() {
                     <dt className="shrink-0 text-xs font-semibold uppercase tracking-wider text-muted sm:w-48 sm:pt-1.5">
                       {category.name}
                     </dt>
-                    <dd className="flex flex-1 flex-wrap gap-2">
-                      {category.skills.map((skill) => (
-                        <Chip key={skill} size="sm" variant="soft" color="default">
-                          {skill}
-                        </Chip>
-                      ))}
+                    <dd className="flex-1 text-sm leading-relaxed text-foreground/90 sm:pt-0.5">
+                      {category.skills.join(', ')}
                     </dd>
                   </div>
                 ))}

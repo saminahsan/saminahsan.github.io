@@ -18,6 +18,16 @@ const { social } = siteConfig;
 
 const SOCIAL_LINKS = [
   {
+    label: 'LinkedIn',
+    href: social.linkedin,
+    icon: LogoLinkedin,
+  },
+   {
+    label: 'GitHub',
+    href: social.github,
+    icon: LogoGithub,
+  },
+  {
     label: 'Google Scholar',
     href: social.googleScholar,
     icon: GraduationCap,
@@ -27,17 +37,7 @@ const SOCIAL_LINKS = [
     href: social.orcid,
     ariaLabel: `ORCID iD ${social.orcidId}`,
     icon: CircleLink,
-  },
-  {
-    label: 'LinkedIn',
-    href: social.linkedin,
-    icon: LogoLinkedin,
-  },
-  {
-    label: 'GitHub',
-    href: social.github,
-    icon: LogoGithub,
-  },
+  }
 ];
 
 function Contact() {
