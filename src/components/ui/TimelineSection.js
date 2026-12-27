@@ -1,6 +1,6 @@
 import { Chip, Link, Typography, cn } from '@heroui/react';
 import { ArrowUpRight, MapPin } from '@gravity-ui/icons';
-import SectionHeading from '../SectionHeading/SectionHeading';
+import SectionHeading from '@/components/ui/SectionHeading';
 
 function getPeriodYear(period) {
   const match = String(period ?? '').match(/\b\d{4}\b/);
@@ -93,7 +93,7 @@ function ItemLocation({ item, className }) {
   return (
     <p
       className={cn(
-        'ms-auto gap-1 text-sm leading-snug text-muted',
+        'gap-1 text-sm leading-snug text-muted',
         className
       )}
     >
@@ -136,6 +136,7 @@ function TimelineEntry({ item }) {
   const hasOrganization = Boolean(
     item.organization || item.publisher || item.department
   );
+  const hasMobileMeta = hasMeta || Boolean(item.location);
   const hasDetails = Boolean(
     item.description ||
       item.authors ||
@@ -147,70 +148,60 @@ function TimelineEntry({ item }) {
   return (
     <div className="flex flex-col gap-2.5">
       <div className="flex min-w-0 flex-col gap-2.5 sm:grid sm:grid-cols-[minmax(0,1fr)_auto] sm:items-start sm:gap-x-3 sm:gap-y-2.5">
-        <div className="flex items-start justify-between gap-3 sm:contents">
-          <h3 className="min-w-0 font-display text-base font-semibold leading-snug tracking-tight text-foreground sm:col-start-1 sm:row-start-1 sm:text-lg lg:text-xl">
-            {item.title}
-          </h3>
+        {hasMobileMeta ? (
+          <div className="flex flex-wrap items-center gap-x-2 gap-y-1.5 sm:hidden">
+            <MetaChip item={item} />
+            <MetaLink item={item} />
+            <ItemLocation item={item} className="flex" />
+          </div>
+        ) : null}
 
-          {hasMeta ? (
-            <div className="flex shrink-0 items-center gap-x-2 sm:hidden">
-              <MetaChip item={item} />
-              <MetaLink item={item} />
-            </div>
-          ) : null}
-        </div>
+        <h3 className="min-w-0 font-display text-base font-semibold leading-snug tracking-tight text-foreground sm:col-start-1 sm:row-start-1 sm:text-lg lg:text-xl">
+          {item.title}
+        </h3>
 
-        {hasOrganization || item.location ? (
-          <div className="flex flex-wrap items-start justify-between gap-x-3 gap-y-1 sm:contents">
-            {hasOrganization ? (
-              <div className="contents sm:col-start-1 sm:row-start-2 sm:flex sm:min-w-0 sm:flex-col">
-                {item.organization || item.publisher ? (
-                  <p className="order-1 text-sm leading-snug text-muted">
-                    {item.organization ? (
-                      item.organizationHref ? (
-                        <Link
-                          href={item.organizationHref}
-                          target="_blank"
-                          rel="noreferrer"
-                          className="gap-1 text-foreground/90"
-                        >
-                          {item.organization}
-                          <Link.Icon>
-                            <ArrowUpRight
-                              className="size-3"
-                              aria-hidden="true"
-                            />
-                          </Link.Icon>
-                        </Link>
-                      ) : (
-                        <span className="font-medium text-foreground/90">
-                          {item.organization}
-                        </span>
-                      )
-                    ) : null}
-
-                    {item.organization && item.publisher ? (
-                      <span aria-hidden="true" className="mx-1.5 text-muted/60">
-                        ·
-                      </span>
-                    ) : null}
-
-                    {item.publisher ? <span>{item.publisher}</span> : null}
-                  </p>
+        {hasOrganization ? (
+          <div className="flex min-w-0 flex-col gap-1 sm:col-start-1 sm:row-start-2">
+            {item.organization || item.publisher ? (
+              <p className="text-sm leading-snug text-muted">
+                {item.organization ? (
+                  item.organizationHref ? (
+                    <Link
+                      href={item.organizationHref}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="gap-1 text-foreground/90"
+                    >
+                      {item.organization}
+                      <Link.Icon>
+                        <ArrowUpRight
+                          className="size-3"
+                          aria-hidden="true"
+                        />
+                      </Link.Icon>
+                    </Link>
+                  ) : (
+                    <span className="font-medium text-foreground/90">
+                      {item.organization}
+                    </span>
+                  )
                 ) : null}
 
-                {item.department ? (
-                  <p className="order-3 w-full text-sm leading-snug text-muted">
-                    {item.department}
-                  </p>
+                {item.organization && item.publisher ? (
+                  <span aria-hidden="true" className="mx-1.5 text-muted/60">
+                    ·
+                  </span>
                 ) : null}
-              </div>
+
+                {item.publisher ? <span>{item.publisher}</span> : null}
+              </p>
             ) : null}
 
-            <ItemLocation
-              item={item}
-              className="order-2 flex shrink-0 sm:hidden"
-            />
+            {item.department ? (
+              <p className="w-full text-sm leading-snug text-muted">
+                {item.department}
+              </p>
+            ) : null}
           </div>
         ) : null}
 
@@ -301,8 +292,8 @@ function TimelineGroup({ group, isFirst, isLast }) {
             )}
           />
         ) : null}
-        <span className="relative z-10 mt-1.5 flex size-3.5 shrink-0 items-center justify-center rounded-full border border-accent bg-background ring-4 ring-accent-soft">
-          <span className="size-1.5 rounded-full bg-linear-to-br from-blue-500 via-indigo-500 to-pink-500" />
+        <span className="relative z-10 mt-1.5 flex size-3.5 shrink-0 items-center justify-center rounded-full bg-background ring-4 ring-accent-soft">
+          <span className="size-1.5 rounded-full bg-accent" />
         </span>
       </div>
 

@@ -1,8 +1,8 @@
 import React from 'react';
 import { Link, Surface, Tabs, Typography } from '@heroui/react';
-import SectionHeading from '../SectionHeading/SectionHeading';
+import SectionHeading from '@/components/ui/SectionHeading';
 import TravelMap from './TravelMap';
-import hobbiesConfig from '../../config/hobbies.json';
+import hobbiesConfig from '@/content/hobbies.json';
 
 function HobbyHeader({ title, description }) {
   return (

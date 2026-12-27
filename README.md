@@ -38,24 +38,26 @@ This runs `next build` and pushes the contents of `out/` (including `.nojekyll` 
 
 ## Updating resume and social links
 
-Edit `src/config/site.json` to update the portrait, resume links (Google Drive), and email/social profile links. Paste a Google Drive share link into `portrait`; it is converted to a direct image URL automatically. The navbar CV menu, profile panel, mobile drawer, contact section, and footer read from this file.
+Edit `src/content/site.json` to update the portrait, resume links (Google Drive), and email/social profile links. Paste a Google Drive share link into `portrait`; it is converted to a direct image URL automatically. The navbar, profile panel, mobile drawer, contact section, and footer read from this file.
 
 ## Structure
 
-```
+```text
 src/
-  config/
-    site.json     # resume and social/contact links
   app/
-    layout.js     # root layout + metadata
-    providers.js  # next-themes provider (dark default)
-    page.js       # renders the portfolio page
-    globals.css   # Tailwind v4 + HeroUI imports, theme tokens, fonts
-  App.js          # navbar, theme toggle and section composition (client component)
-  Components/     # About, Experiences, Projects, ProjectTile, Skills, Contact, SectionHeading
-  Images/         # project screenshots
-public/           # static assets (favicon, manifest, robots.txt, CNAME, .nojekyll)
-next.config.mjs   # static export configuration
-postcss.config.mjs # Tailwind CSS v4 PostCSS plugin
-opencode.json     # project-scoped HeroUI MCP server configuration
+    layout.js             # root layout + metadata
+    providers.js          # next-themes provider (dark default)
+    page.js               # server entry: parses research.bib, composes sections
+    globals.css           # Tailwind v4 + HeroUI imports, theme tokens, fonts
+  components/
+    layout/               # PortfolioShell (client state), Navbar, ThemeToggle, ProfileNavigation
+    sections/             # About, Research, Experiences, Skills, Hobbies, Projects, Contact, TravelMap
+    ui/                   # CopyButton, ProfileAvatar, SectionHeading, ProjectTile, TimelineSection
+  content/                # site config, section data (JSON), research.bib
+  lib/                    # parseBibtex.js
+public/                   # static assets (favicon, manifest, robots.txt, CNAME, .nojekyll)
+next.config.mjs           # static export configuration
+jsconfig.json             # `@/*` import alias to src/
+postcss.config.mjs        # Tailwind CSS v4 PostCSS plugin
+opencode.json             # project-scoped HeroUI MCP server configuration
 ```

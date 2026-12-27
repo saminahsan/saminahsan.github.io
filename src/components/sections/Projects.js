@@ -1,8 +1,8 @@
 import React from 'react';
 import { Link } from '@heroui/react';
-import ProjectTile from '../ProjectTile/ProjectTile';
-import SectionHeading from '../SectionHeading/SectionHeading';
-import projectsConfig from '../../config/projects.json';
+import ProjectTile from '@/components/ui/ProjectTile';
+import SectionHeading from '@/components/ui/SectionHeading';
+import projectsConfig from '@/content/projects.json';
 
 function Projects() {
   return (

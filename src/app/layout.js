@@ -2,9 +2,9 @@ import './globals.css';
 import { Providers } from './providers';
 
 export const metadata = {
-  title: 'Samin Ahsan',
+  title: 'Samin Ahsan - Researcher & Software Engineer',
   description:
-    'Portfolio of Samin Ahsan, a software engineer based in Dhaka, Bangladesh.',
+    'Portfolio of Samin Ahsan, HCI-SE researcher and Java software engineer.',
   manifest: '/manifest.json',
   icons: {
     icon: '/favicon.ico',

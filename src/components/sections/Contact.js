@@ -10,13 +10,23 @@ import {
   LogoGithub,
   LogoLinkedin,
 } from '@gravity-ui/icons';
-import SectionHeading from '../SectionHeading/SectionHeading';
-import CopyButton from '../CopyButton';
-import siteConfig from '../../config/site.json';
+import SectionHeading from '@/components/ui/SectionHeading';
+import CopyButton from '@/components/ui/CopyButton';
+import siteConfig from '@/content/site.json';
 
 const { social } = siteConfig;
 
 const SOCIAL_LINKS = [
+  {
+    label: 'LinkedIn',
+    href: social.linkedin,
+    icon: LogoLinkedin,
+  },
+   {
+    label: 'GitHub',
+    href: social.github,
+    icon: LogoGithub,
+  },
   {
     label: 'Google Scholar',
     href: social.googleScholar,
@@ -27,17 +37,7 @@ const SOCIAL_LINKS = [
     href: social.orcid,
     ariaLabel: `ORCID iD ${social.orcidId}`,
     icon: CircleLink,
-  },
-  {
-    label: 'LinkedIn',
-    href: social.linkedin,
-    icon: LogoLinkedin,
-  },
-  {
-    label: 'GitHub',
-    href: social.github,
-    icon: LogoGithub,
-  },
+  }
 ];
 
 function Contact() {
