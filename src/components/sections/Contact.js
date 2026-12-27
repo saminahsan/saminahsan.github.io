@@ -10,9 +10,9 @@ import {
   LogoGithub,
   LogoLinkedin,
 } from '@gravity-ui/icons';
-import SectionHeading from '../SectionHeading/SectionHeading';
-import CopyButton from '../CopyButton';
-import siteConfig from '../../config/site.json';
+import SectionHeading from '@/components/ui/SectionHeading';
+import CopyButton from '@/components/ui/CopyButton';
+import siteConfig from '@/content/site.json';
 
 const { social } = siteConfig;
 

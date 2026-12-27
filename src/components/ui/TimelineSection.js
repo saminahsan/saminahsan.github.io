@@ -1,6 +1,6 @@
 import { Chip, Link, Typography, cn } from '@heroui/react';
 import { ArrowUpRight, MapPin } from '@gravity-ui/icons';
-import SectionHeading from '../SectionHeading/SectionHeading';
+import SectionHeading from '@/components/ui/SectionHeading';
 
 function getPeriodYear(period) {
   const match = String(period ?? '').match(/\b\d{4}\b/);

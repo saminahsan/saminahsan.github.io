@@ -1,6 +1,6 @@
 import { Fragment } from 'react';
-import siteConfig from '../../config/site.json';
-import TimelineSection from '../Timeline/TimelineSection';
+import siteConfig from '@/content/site.json';
+import TimelineSection from '@/components/ui/TimelineSection';
 
 const { researchInterests = [] } = siteConfig;
 

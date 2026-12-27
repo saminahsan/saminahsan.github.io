@@ -1,9 +1,9 @@
 import React from 'react';
-import academicItems from '../../config/academicExperience.json';
-import industryItems from '../../config/industryExperience.json';
-import educationItems from '../../config/education.json';
-import achievementConfig from '../../config/achievements.json';
-import TimelineSection from '../Timeline/TimelineSection';
+import academicItems from '@/content/academicExperience.json';
+import industryItems from '@/content/industryExperience.json';
+import educationItems from '@/content/education.json';
+import achievementConfig from '@/content/achievements.json';
+import TimelineSection from '@/components/ui/TimelineSection';
 
 const achievementSubsections = [
   {

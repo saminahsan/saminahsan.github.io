@@ -1,7 +1,7 @@
 import { Link, Typography } from '@heroui/react';
 import { buttonVariants } from '@heroui/styles';
-import siteConfig from '../../config/site.json';
-import ProfileAvatar from '../ProfileAvatar';
+import siteConfig from '@/content/site.json';
+import ProfileAvatar from '@/components/ui/ProfileAvatar';
 
 const { name, tagline, bio } = siteConfig;
 

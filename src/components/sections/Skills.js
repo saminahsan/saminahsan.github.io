@@ -1,7 +1,7 @@
 import React from 'react';
 import { Typography } from '@heroui/react';
-import SectionHeading from '../SectionHeading/SectionHeading';
-import skillsConfig from '../../config/skills.json';
+import SectionHeading from '@/components/ui/SectionHeading';
+import skillsConfig from '@/content/skills.json';
 
 function SubsectionHeading({ children }) {
   return (

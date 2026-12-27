@@ -1,6 +1,8 @@
+'use client';
+
 import { useState } from 'react';
 import { Avatar, cn } from '@heroui/react';
-import siteConfig from '../config/site.json';
+import siteConfig from '@/content/site.json';
 
 function getDriveFileId(url) {
   try {

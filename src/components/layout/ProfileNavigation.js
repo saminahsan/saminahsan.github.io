@@ -21,9 +21,9 @@ import {
   Person,
   Sparkles,
 } from '@gravity-ui/icons';
-import CopyButton from '../CopyButton';
-import ProfileAvatar from '../ProfileAvatar';
-import siteConfig from '../../config/site.json';
+import CopyButton from '@/components/ui/CopyButton';
+import ProfileAvatar from '@/components/ui/ProfileAvatar';
+import siteConfig from '@/content/site.json';
 
 export const NAV_ITEMS = [
   { name: 'About', link: '#about', icon: Person },
